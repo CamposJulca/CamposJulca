@@ -67,11 +67,11 @@ public:
 <table>
 <tr>
 <td width="33%" valign="top">
-<h3>📊 <a href="https://github.com/CamposJulca/RNI-InfoEngine">RNI-InfoEngine</a></h3>
+<h3>📊 RNI-InfoEngine</h3>
 <p><b>Public-sector data &amp; analytics engine</b></p>
 <p>ETL pipelines, analytics and an AI module that answers natural-language questions over institutional data (Red Nacional de Información).</p>
 <p><code>Python · FastAPI · Pandas · PostgreSQL · LLM</code></p>
-<p>🟡 <b>Active development</b></p>
+<p>🔒 <b>Private repository (institutional)</b></p>
 </td>
 <td width="33%" valign="top">
 <h3>📄 <a href="https://github.com/CamposJulca/SIGMA">SIGMA</a></h3>
