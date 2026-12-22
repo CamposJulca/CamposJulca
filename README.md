@@ -66,21 +66,14 @@ public:
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<h3>📊 RNI-InfoEngine</h3>
-<p><b>Public-sector data &amp; analytics engine</b></p>
-<p>ETL pipelines, analytics and an AI module that answers natural-language questions over institutional data (Red Nacional de Información).</p>
-<p><code>Python · FastAPI · Pandas · PostgreSQL · LLM</code></p>
-<p>🔒 <b>Private repository (institutional)</b></p>
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <h3>📄 <a href="https://github.com/CamposJulca/SIGMA">SIGMA</a></h3>
 <p><b>Self-hosted document platform</b></p>
 <p>Distributed, auditable document management to centralize institutional information across multiple nodes.</p>
 <p><code>Django · PostgreSQL · Docker · Redis</code></p>
 <p>🟢 <b>In use</b></p>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <h3>🏙️ <a href="https://github.com/CamposJulca/UrbIA-Project">UrbIA</a></h3>
 <p><b>Urban monitoring architecture</b></p>
 <p>Open-source urban intelligence: SDN controller and microservices for real-time IoT monitoring. Ph.D. research.</p>
@@ -96,7 +89,6 @@ public:
 
 - 🤖 **AI & Data Analytics** in the public financial sector: data pipelines, AI models from concept to production, data governance
 - 🏢 **Founder & technical lead of NEUSI**: software, data/BI, IoT and AI solutions for companies and public institutions
-- 🏛️ **Data infrastructure for the Unidad para las Víctimas** (Red Nacional de Información)
 - 🧩 **Entity resolution with AI**: fuzzy matching of messy public records (blocking + similarity + LLM for the grey zone)
 - 🎓 **Ph.D. in Engineering (Automation)** at Universidad Nacional de Colombia
 
