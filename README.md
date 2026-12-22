@@ -66,12 +66,35 @@ public:
 
 <table>
 <tr>
-<td width="100%" valign="top">
-<h3>🏙️ <a href="https://github.com/CamposJulca/UrbIA-Project">UrbIA</a></h3>
-<p><b>Urban monitoring architecture</b></p>
-<p>Open-source urban intelligence: SDN controller and microservices for real-time IoT monitoring. Ph.D. research.</p>
-<p><code>IoT · SDN · Ryu · OpenFlow · Python</code></p>
-<p>🔬 <b>Research prototype</b></p>
+<td width="50%" valign="top">
+<h3>🏙️ <a href="https://github.com/CamposJulca/urbia-lab">urbia-lab</a></h3>
+<p><b>Ph.D. research testbed</b></p>
+<p>Open vSwitch testbed and closed-loop simulation for regulating urban energy telemetry. Predictions are registered before each measurement.</p>
+<p><code>Python · C · SDN · Open vSwitch</code></p>
+<p>🔬 <b>Active research</b></p>
+</td>
+<td width="50%" valign="top">
+<h3>🤖 <a href="https://github.com/CamposJulca/llm-como-cola">llm-como-cola</a></h3>
+<p><b>An LLM server is a queue</b></p>
+<p>Simulator and fake OpenAI-style server to study how reasoning mode, latency and feedback control interact.</p>
+<p><code>Python · Queueing theory · Control · LLM inference</code></p>
+<p>🧪 <b>Tested simulator, no GPU needed</b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🔁 <a href="https://github.com/CamposJulca/delayed-feedback-sim">delayed-feedback-sim</a></h3>
+<p><b>When a loop slows down its own sensor</b></p>
+<p>Small, hand-checkable simulator of a feedback loop whose own actions add delay to its measurements.</p>
+<p><code>Python · JavaScript · Control theory</code></p>
+<p>▶️ <a href="https://camposjulca.github.io/delayed-feedback-sim/"><b>Interactive demo</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🎲 <a href="https://github.com/CamposJulca/proceso-poisson">proceso-poisson</a></h3>
+<p><b>How does randomness arrive?</b></p>
+<p>The Poisson process in six interactive scenes, from bursts to the bus paradox. In Spanish.</p>
+<p><code>JavaScript · Probability</code></p>
+<p>▶️ <a href="https://camposjulca.github.io/proceso-poisson/"><b>Interactive demo</b></a></p>
 </td>
 </tr>
 </table>
